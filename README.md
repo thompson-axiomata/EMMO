@@ -1,3 +1,21 @@
+## EMMO · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#emmo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/emmo/) · [Publisher resource](https://emmo-repo.github.io/about.html)
+
+The Elementary Multiperspective Material Ontology connects physical perspectives and descriptions of materials.
+
+```mermaid
+flowchart LR
+    A["Material sample"] -->|"undergoes"| B["Measurement process"]
+    B -->|"produces"| C["Measurement result"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [emmo-repo/EMMO](https://github.com/emmo-repo/EMMO) at [`0ed082bbd8`](https://github.com/emmo-repo/EMMO/commit/0ed082bbd8bd84a4088e29ae1cbccda70fa20250). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5730500.svg)](https://doi.org/10.5281/zenodo.5730500)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![CI tests](https://github.com/emmo-repo/EMMO/workflows/CI%20tests/badge.svg)
