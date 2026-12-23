@@ -1,6 +1,8 @@
 ## EMMO · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#emmo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/emmo/) · [Publisher resource](https://emmo-repo.github.io/about.html)
+[Explore EMMO in WebVOWL](https://webvowl.thompsonaxiomata.com/#emmo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#emmo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/emmo/) · [Publisher resource](https://emmo-repo.github.io/about.html)
+
+1.0.4 · 2026-11-05 · EMMO contributors. All 43 modules reached from emmo.ttl through the release catalog. [Publisher source](https://codeload.github.com/emmo-repo/EMMO/zip/refs/tags/1.0.4)
 
 The Elementary Multiperspective Material Ontology connects physical perspectives and descriptions of materials.
 
