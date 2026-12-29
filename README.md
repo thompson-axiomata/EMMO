@@ -1,8 +1,12 @@
-## EMMO · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> EMMO · Independent study guide
 
 [Explore EMMO in WebVOWL](https://webvowl.thompsonaxiomata.com/#emmo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#emmo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/emmo/) · [Publisher resource](https://emmo-repo.github.io/about.html)
 
 1.0.4 · 2026-11-05 · EMMO contributors. All 43 modules reached from emmo.ttl through the release catalog. [Publisher source](https://codeload.github.com/emmo-repo/EMMO/zip/refs/tags/1.0.4)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Elementary Multiperspective Material Ontology (EMMO) architecture: top level, perspectives, reference, disciplines"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/EMMO/"><img src="https://raw.githubusercontent.com/thompson-axiomata/EMMO/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of EMMO, 32 of its best-connected classes"></a></p>
 

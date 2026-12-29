@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1066" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Elementary Multiperspective Material Ontology (EMMO) architecture</title>
+<desc id="d">Top level: Mereocausality; Perspectives: Contrast, Holistic, Persistence, Reductionistic, Semiotics; Reference: Standard model, Physicalistic, Information and symbols, Workflow and agency; Disciplines: Metrology and ISQ, Units, Materials and chemistry, Manufacturing, Mathematics and models</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Elementary Multiperspective Material Ontology (EMMO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Materials and physics seen from several perspectives</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">1,910 classes · 272 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Mereology and causality</text>
+<rect x="24" y="384.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="384.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="418.0" font-size="18" fill="#23617a" font-weight="700">Perspectives</text>
+<text x="46.0" y="441.0" font-size="13" fill="#4c5d69" font-weight="400">Ways to look at the same</text>
+<text x="46.0" y="459.0" font-size="13" fill="#4c5d69" font-weight="400">thing</text>
+<rect x="24" y="567.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="567.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="601.0" font-size="18" fill="#008881" font-weight="700">Reference</text>
+<text x="46.0" y="624.0" font-size="13" fill="#4c5d69" font-weight="400">Shared middle layer</text>
+<rect x="24" y="800.0" width="1710.0" height="152.0" rx="16" fill="#f8efe5"/><rect x="24" y="800.0" width="6" height="152.0" rx="3" fill="#9a5a1e"/>
+<text x="46.0" y="834.0" font-size="18" fill="#9a5a1e" font-weight="700">Disciplines</text>
+<text x="46.0" y="857.0" font-size="13" fill="#4c5d69" font-weight="400">Field-specific modules</text>
+<path d="M817.0 587.0L817.0 560.5Q817.0 551.5 826.0 551.5L835.0 551.5Q844.0 551.5 844.0 542.5L844.0 381.0Q844.0 372.0 853.0 372.0L965.0 372.0Q974.0 372.0 974.0 363.0L974.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1157.0 699.0L1157.0 750.5Q1157.0 759.5 1148.0 759.5L818.0 759.5Q809.0 759.5 809.0 750.5L809.0 699.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 587.0L451.0 560.5Q451.0 551.5 442.0 551.5L409.0 551.5Q400.0 551.5 400.0 542.5L400.0 516.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 587.0L1549.0 560.5Q1549.0 551.5 1558.0 551.5L1575.0 551.5Q1584.0 551.5 1584.0 542.5L1584.0 516.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M704.0 820.0L704.0 738.2Q704.0 729.2 695.0 729.2L635.0 729.2Q626.0 729.2 626.0 720.2L626.0 560.5Q626.0 551.5 635.0 551.5L687.0 551.5Q696.0 551.5 696.0 542.5L696.0 516.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1000.0 820.0L1000.0 738.2Q1000.0 729.2 991.0 729.2L749.0 729.2Q740.0 729.2 740.0 738.2L740.0 820.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1314.0 820.0L1314.0 738.2Q1314.0 729.2 1305.0 729.2L1202.0 729.2Q1193.0 729.2 1193.0 720.2L1193.0 699.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1592.0 820.0L1592.0 738.2Q1592.0 729.2 1583.0 729.2L1550.0 729.2Q1541.0 729.2 1541.0 720.2L1541.0 699.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M390.0 820.0L390.0 738.2Q390.0 729.2 399.0 729.2L416.0 729.2Q425.0 729.2 425.0 720.2L425.0 699.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1000.0 404.0L1000.0 345.0Q1000.0 340.0 1005.0 340.0L1005.0 340.0Q1010.0 340.0 1010.0 335.0L1010.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1000.0 404.0L1000.0 345.0Q1000.0 340.0 1005.0 340.0L1005.0 340.0Q1010.0 340.0 1010.0 335.0L1010.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M632.0 820.0L632.0 768.5Q632.0 759.5 623.0 759.5L435.0 759.5Q426.0 759.5 426.0 768.5L426.0 820.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M632.0 820.0L632.0 768.5Q632.0 759.5 623.0 759.5L435.0 759.5Q426.0 759.5 426.0 768.5L426.0 820.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M461.0 699.0L461.0 780.8Q461.0 789.8 470.0 789.8L659.0 789.8Q668.0 789.8 668.0 798.8L668.0 820.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M461.0 699.0L461.0 780.8Q461.0 789.8 470.0 789.8L659.0 789.8Q668.0 789.8 668.0 798.8L668.0 820.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1278.0 820.0L1278.0 798.8Q1278.0 789.8 1269.0 789.8L785.0 789.8Q776.0 789.8 776.0 798.8L776.0 820.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1278.0 820.0L1278.0 798.8Q1278.0 789.8 1269.0 789.8L785.0 789.8Q776.0 789.8 776.0 798.8L776.0 820.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="969.4" y="329.0" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1005.0" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">has tile</text>
+<rect x="458.9" y="748.5" width="140.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="529.0" y="764.0" font-size="13" fill="#8a4315" text-anchor="middle">has numerical part</text>
+<rect x="497.9" y="778.8" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="564.5" y="794.2" font-size="13" fill="#8a4315" text-anchor="middle">has quantity part</text>
+<rect x="960.4" y="778.8" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1027.0" y="794.2" font-size="13" fill="#8a4315" text-anchor="middle">has quantity part</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Mereocausality</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">90</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >Item</text>
+<text x="886.0" y="271.0" font-size="13.5" fill="#19242d" >Fusion</text>
+<rect x="282.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M282.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="294.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Contrast</text>
+<text x="506.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<rect x="1170.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1170.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1182.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Holistic</text>
+<text x="1394.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">10</text>
+<text x="1182.0" y="458.0" font-size="13.5" fill="#19242d" >Qualified Role</text>
+<text x="1182.0" y="479.0" font-size="13.5" fill="#19242d" >Qualified Whole</text>
+<rect x="1466.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1466.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1478.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Persistence</text>
+<text x="1690.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">63</text>
+<text x="1478.0" y="458.0" font-size="13.5" fill="#19242d" >Object</text>
+<text x="1478.0" y="479.0" font-size="13.5" fill="#19242d" >Process</text>
+<rect x="874.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Reductionistic</text>
+<text x="1098.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">30</text>
+<text x="886.0" y="458.0" font-size="13.5" fill="#19242d" >Tessellation</text>
+<text x="886.0" y="479.0" font-size="13.5" fill="#19242d" >Tile</text>
+<rect x="578.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M578.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="590.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Semiotics</text>
+<text x="802.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">97</text>
+<text x="590.0" y="458.0" font-size="13.5" fill="#19242d" >Semiosis</text>
+<text x="590.0" y="479.0" font-size="13.5" fill="#19242d" >Semiotic Entity</text>
+<rect x="691.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Standard model</text>
+<text x="915.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">120</text>
+<text x="703.0" y="641.0" font-size="13.5" fill="#19242d" >Standard Model Particle</text>
+<text x="703.0" y="662.0" font-size="13.5" fill="#19242d" >Elementary Particle</text>
+<text x="703.0" y="683.0" font-size="13.5" fill="#19242d" >Fundamental Physical System</text>
+<rect x="1057.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Physicalistic</text>
+<text x="1281.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">39</text>
+<text x="1069.0" y="641.0" font-size="13.5" fill="#19242d" >Physical Object</text>
+<text x="1069.0" y="662.0" font-size="13.5" fill="#19242d" >Physical Particle</text>
+<text x="1069.0" y="683.0" font-size="13.5" fill="#19242d" >Physical Phenomenon</text>
+<rect x="325.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Information and symbols</text>
+<text x="549.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">56</text>
+<text x="337.0" y="641.0" font-size="13.5" fill="#19242d" >DataBy Discretness</text>
+<text x="337.0" y="662.0" font-size="13.5" fill="#19242d" >DataBy Nature</text>
+<text x="337.0" y="683.0" font-size="13.5" fill="#19242d" >DataBy Numerical</text>
+<rect x="1423.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Workflow and agency</text>
+<text x="1647.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">54</text>
+<text x="1435.0" y="641.0" font-size="13.5" fill="#19242d" >ProcessBy Agency</text>
+<text x="1435.0" y="662.0" font-size="13.5" fill="#19242d" >ParticipantBy Agency</text>
+<text x="1435.0" y="683.0" font-size="13.5" fill="#19242d" >Holistic System</text>
+<rect x="578.0" y="820.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M578.0 830.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="590.0" y="843.0" font-size="15" fill="#fff" font-weight="700">Metrology and ISQ</text>
+<text x="802.0" y="843.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">605</text>
+<text x="590.0" y="874.0" font-size="13.5" fill="#19242d" >Quantity</text>
+<text x="590.0" y="895.0" font-size="13.5" fill="#19242d" >Metrological</text>
+<text x="590.0" y="916.0" font-size="13.5" fill="#19242d" >Measurement</text>
+<rect x="874.0" y="820.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M874.0 830.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="886.0" y="843.0" font-size="15" fill="#fff" font-weight="700">Units</text>
+<text x="1098.0" y="843.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,896</text>
+<text x="886.0" y="874.0" font-size="13.5" fill="#19242d" >SIDimensional Unit</text>
+<text x="886.0" y="895.0" font-size="13.5" fill="#19242d" >SIPrefix</text>
+<text x="886.0" y="916.0" font-size="13.5" fill="#19242d" >Metric Prefixed Unit</text>
+<rect x="1170.0" y="820.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1170.0 830.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1182.0" y="843.0" font-size="15" fill="#fff" font-weight="700">Materials and chemistry</text>
+<text x="1394.0" y="843.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">346</text>
+<text x="1182.0" y="874.0" font-size="13.5" fill="#19242d" >Chemical</text>
+<text x="1182.0" y="895.0" font-size="13.5" fill="#19242d" >Continuum Substance</text>
+<text x="1182.0" y="916.0" font-size="13.5" fill="#19242d" >Material</text>
+<rect x="1466.0" y="820.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1466.0 830.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1478.0" y="843.0" font-size="15" fill="#fff" font-weight="700">Manufacturing</text>
+<text x="1690.0" y="843.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">161</text>
+<text x="1478.0" y="874.0" font-size="13.5" fill="#19242d" >Technology Process</text>
+<text x="1478.0" y="895.0" font-size="13.5" fill="#19242d" >Product</text>
+<text x="1478.0" y="916.0" font-size="13.5" fill="#19242d" >Manufacturer</text>
+<rect x="282.0" y="820.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M282.0 830.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="294.0" y="843.0" font-size="15" fill="#fff" font-weight="700">Mathematics and models</text>
+<text x="506.0" y="843.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">153</text>
+<text x="294.0" y="874.0" font-size="13.5" fill="#19242d" >Mathematical</text>
+<text x="294.0" y="895.0" font-size="13.5" fill="#19242d" >Computer Science</text>
+<text x="294.0" y="916.0" font-size="13.5" fill="#19242d" >Computation</text>
+<text x="46.0" y="990.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 986.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="990.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 986.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="990.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="990.0" font-size="13" fill="#4c5d69" >Numbers count terms: classes, relations and individuals.</text>
+<path d="M24 1010.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1038.0" font-size="13" fill="#4c5d69" >Source: EMMO 1.0.4</text>
+<text x="1712.0" y="1038.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
