@@ -4,6 +4,16 @@
 
 1.0.4 · 2026-11-05 · EMMO contributors. All 43 modules reached from emmo.ttl through the release catalog. [Publisher source](https://codeload.github.com/emmo-repo/EMMO/zip/refs/tags/1.0.4)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/EMMO/"><img src="https://raw.githubusercontent.com/thompson-axiomata/EMMO/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of EMMO, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/EMMO/) · 1,910 classes, 295 properties |
+| **Persistent IRI** | <https://w3id.org/emmo/emmo> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/emmo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/emmo/> |
+| **License** | [CC BY 4.0](https://github.com/emmo-repo/EMMO/blob/master/emmo.ttl) |
+
 The Elementary Multiperspective Material Ontology connects physical perspectives and descriptions of materials.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [emmo-repo/EMMO](https://github.com/emmo-repo/EMMO) at [`0ed082bbd8`](https://github.com/emmo-repo/EMMO/commit/0ed082bbd8bd84a4088e29ae1cbccda70fa20250). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/EMMO/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=EMMO">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=EMMO">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=EMMO">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=EMMO">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=EMMO">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=EMMO">Book a call</a></p>
 
 ---
 
