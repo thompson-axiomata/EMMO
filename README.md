@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [emmo-repo/EMMO](https://github.com/emmo-repo/EMMO) at [`0ed082bbd8`](https://github.com/emmo-repo/EMMO/commit/0ed082bbd8bd84a4088e29ae1cbccda70fa20250). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [emmo-repo/EMMO](https://github.com/emmo-repo/EMMO) at [`0ed082bbd8`](https://github.com/emmo-repo/EMMO/commit/0ed082bbd8bd84a4088e29ae1cbccda70fa20250). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
