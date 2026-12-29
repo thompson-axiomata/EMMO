@@ -19,6 +19,8 @@ EMMO provides a framework for knowledge capture and interoperability in applied 
 It is released under a Creative Commons CC BY 4.0 license.
 
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## EMMO resources
 
 * [EMMO Wiki] - documentation
