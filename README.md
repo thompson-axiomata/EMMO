@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/EMMO/) · 1,910 classes, 295 properties |
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/EMMO/) · 1,763 classes, 254 properties |
 | **Persistent IRI** | <https://w3id.org/emmo/emmo> ([W3ID](https://w3id.org/)) |
 | **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/emmo> |
 | **Atlas record** | <https://thompsonaxiomata.com/atlas/record/emmo/> |
